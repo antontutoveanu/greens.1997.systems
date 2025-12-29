@@ -1,0 +1,9 @@
+#triangle {
+    width: 0;
+	height: 0;
+    margin: auto;
+    margin-top: 25vh;
+	border-left: 275px solid transparent;
+	border-right: 275px solid transparent;
+	border-bottom: 500px solid #0f7907;
+}
